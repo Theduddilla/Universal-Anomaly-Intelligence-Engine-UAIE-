@@ -1,5 +1,7 @@
 # Universal-Anomaly-Intelligence-Engine-UAIE-
 “Universal Anomaly Intelligence Engine”  Use cases:  Earthquake risk (this idea) IT outage prediction , Health anomaly detection Industrial failure prediction
+
+
                 ┌────────────────────────────┐
                 │   Data Sources (Any Domain)│
                 │ Logs | Metrics | IoT | Geo │
@@ -56,11 +58,6 @@ This aligns with:
 
 Causal Inference
 3. Probabilistic Risk Forecasting
-
-Inspired by:
-
-Bayesian Inference
-Probabilistic Seismic Hazard Assessment
 
 Output:
 
